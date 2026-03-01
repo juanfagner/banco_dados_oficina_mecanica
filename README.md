@@ -1,4 +1,4 @@
-### Construindo seu Primeiro Projeto Lógico de Banco de Dados (ECOMMERCE) 🛒
+### Construindo seu Primeiro Projeto Lógico de Banco de Dados (OFICINA MECÂNICA) 🛒
 
 ℹ️  **NOTE:** Este repositório foi desenvolvido para o desafio de projeto do **Construa um Projeto Lógico de Banco de Dados do Zero** do  **Potência Tech powered by iFood | Ciência de Dados** na plataforma da [DIO](https://www.dio.me/) [1].
 
